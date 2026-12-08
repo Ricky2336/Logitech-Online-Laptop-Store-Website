@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Laptops | Logitech</title>
+    <style>
+      * {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: lightgrey;
+      }
+      .logo-block {
+        display: flex;
+        align-items: center;
+      }
+      .logo {
+        width: 150px;
+      }
+      .name {
+        font-weight: bold;
+        font-size: 2.5rem;
+        display: inline-block;
+      }
+      .searchbar {
+        width: 600px;
+        height: 37.5px;
+        border: none;
+        padding: 5px;
+      }
+      .searchbar-btn {
+        padding: 15px;
+        border: none;
+        background-color: #1e3a8a;
+        cursor: pointer;
+      }
+      .search-icon {
+        font-weight: bold;
+        color: white;
+      }
+      .navbar ul li {
+        list-style: none;
+        display: inline-block;
+        margin: 20px;
+      }
+      .navbar ul li a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        transition: 0.4s;
+      }
+      .navbar ul li a:hover {
+        border-bottom: 3px solid #1e3a8a;
+        padding: 5px;
+      }
+      h1 {
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+      .product {
+        width: 300px;
+        height: 400px;
+        padding-bottom: 30px;
+        padding-top: 20px;
+        border: 3px solid #1e3a8a;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 12px;
+        background-color: white;
+        transition: 0.2s;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      .product:hover {
+        border: 3px solid green;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+      .p-img {
+        width: 100%;
+        border-radius: 12px;
+      }
+      .p-name {
+        font-weight: bold;
+        font-size: 1.2rem;
+        margin-top: 10px;
+      }
+      .p-price {
+        color: green;
+        font-weight: bold;
+        margin: 5px;
+      }
+      .p-btn {
+        padding: 10px;
+        border: none;
+        width: 100px;
+        border-radius: 10px;
+        background-color: orange;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .p-btn:hover {
+        width: 150px;
+      }
+      .product-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        margin-top: 40px;
+      }
+      .fp {
+        font-size: 1.2rem;
+        margin-top: 20px;
+        color: black;
+      }
+      .fh {
+        color: black;
+        font-size: 2rem;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+        font-weight: bold;
+      }
+      .footer-sub1 {
+        width: 400px;
+        display: inline-block;
+      }
+      .footer-sub2 {
+        display: inline-block;
+      }
+      .footer2-p {
+        font-size: 1.1rem;
+        margin: 10px;
+        color: black;
+      }
+      .footer2-h {
+        font-size: 1.2rem;
+        color: black;
+        margin-bottom: 20px;
+        font-weight: bold;
+      }
+      .footer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 200px;
+        background-color: lightgrey;
+        padding: 20px;
+        margin-top: 50px;
+      }
+      .footer-sub3 {
+        display: inline-block;
+        width: 360px;
+      }
+      .footer3-p {
+        color: black;
+        font-size: 1.2rem;
+      }
+      .footer3-h {
+        font-size: 1.3rem;
+        color: black;
+        font-weight: bold;
+        margin-bottom: 15px;
+      }
+      .footer3-search {
+        width: 300px;
+        height: 30px;
+        margin-top: 15px;
+      }
+      .footer3-btn {
+        padding: 8px;
+        width: 50px;
+        border-radius: 4px;
+        border: none;
+        background-color: green;
+        color: white;
+        cursor: pointer;
+      }
+      .footer-bottom {
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .footer-bottom-p {
+        font-size: 1.1rem;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo-block">
+        <img src="pic/logo.png" alt="" class="logo" />
+        <p class="name">Logitech</p>
+      </div>
+      <div>
+        <input type="text" placeholder="Search.." class="searchbar" /><button
+          class="searchbar-btn"
+        >
+          <p class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </p>
+        </button>
+      </div>
+
+      <ul>
+        <li>
+          <a href="2.html">Brands</a>
+        </li>
+        <li>
+          <a href="3.html">Laptops</a>
+        </li>
+        <li>
+          <a href="4.html">Admin Dashboard</a>
+        </li>
+      </ul>
+    </nav>
+    <h1 id="gaming-laptops">High-End Gaming Laptops</h1>
+    <div class="product-row">
+      <div class="product">
+        <img src="laptop pic/14.webp" alt="" class="p-img" />
+        <p class="p-name">MSI Titan 18 HX</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/15.webp" alt="" class="p-img" />
+        <p class="p-name">MSI Raider A16 HX</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/16.webp" alt="" class="p-img" />
+        <p class="p-name">MSI Katana 15 HX</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/26.png" alt="" class="p-img" />
+        <p class="p-name">ROG Zephyrus G16</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+    </div>
+
+    <div class="product-row">
+      <div class="product">
+        <img src="laptop pic/21.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo Legion 7a</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/22.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo Legion Pro 5i</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/23.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo Legion 7i</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/27.jpg" alt="" class="p-img" />
+        <p class="p-name">ROG Strix Scar 18</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+    </div>
+
+    <h1>Budget Gaming Laptops</h1>
+    <div class="product-row">
+      <div class="product">
+        <img src="laptop pic/25.jpg" alt="" class="p-img" />
+        <p class="p-name">ROG Flow Z13</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/2.webp" alt="" class="p-img" />
+        <p class="p-name">Asus TUF A17 Gaming</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/18.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo LOQ Essential</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/1.webp" alt="" class="p-img" />
+        <p class="p-name">MSI Cyborg 15</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+    </div>
+    <h1 id="dailyuse">Laptops for Daily Use</h1>
+    <div class="product-row">
+      <div class="product">
+        <img src="laptop pic/10.webp" alt="" class="p-img" />
+        <p class="p-name">MSI Thin 15</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/3.webp" alt="" class="p-img" />
+        <p class="p-name">Infinix XBook 15</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/20.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo Slim 7i</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/24.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo Chromebook m</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+    </div>
+
+    <div class="product-row">
+      <div class="product">
+        <img src="laptop pic/4.webp" alt="" class="p-img" />
+        <p class="p-name">Asus Vivobook 15</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/5.webp" alt="" class="p-img" />
+        <p class="p-name">Asus Vivobook Go 15</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/8.avif" alt="" class="p-img" />
+        <p class="p-name">Apple M5 Macbook Air</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/29.jpg" alt="" class="p-img" />
+        <p class="p-name">Macbook Neo</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+    </div>
+    <h1 id="creator-laptops">Professional Laptops</h1>
+    <div class="product-row">
+      <div class="product">
+        <img src="laptop pic/11.webp" alt="" class="p-img" />
+        <p class="p-name">MSI Modern 14</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/12.webp" alt="" class="p-img" />
+        <p class="p-name">MSI VenturePro 16</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/13.webp" alt="" class="p-img" />
+        <p class="p-name">MSI Stealth 18 HX</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/17.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo ThinkPad X1 Carbon</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+    </div>
+    <div class="product-row">
+      <div class="product">
+        <img src="laptop pic/19.avif" alt="" class="p-img" />
+        <p class="p-name">Lenovo Yogo 7i 2-in-1</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/6.webp" alt="" class="p-img" />
+        <p class="p-name">Asus Zenbook S14</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/28.png" alt="" class="p-img" />
+        <p class="p-name">Asus ProArt P16</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="laptop pic/30.jpg" alt="" class="p-img" />
+        <p class="p-name">Macbook Pro (PROLED Display)</p>
+        <p class="p-price">$500</p>
+        <button class="p-btn">Buy</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-sub1">
+        <p class="fh">Logitech</p>
+        <p class="fp">
+          Welcome to Logitech, your trusted destination for quality laptops. We
+          offer a wide range of reliable, high-performance laptops designed to
+          meet your needs.
+        </p>
+      </div>
+
+      <div class="footer-sub2">
+        <p class="footer2-h">Follow Us On</p>
+        <p class="footer2-p"><i class="fa-brands fa-facebook"></i> Facebook</p>
+        <p class="footer2-p">
+          <i class="fa-brands fa-instagram"></i> Instagram
+        </p>
+        <p class="footer2-p"><i class="fa-brands fa-twitter"></i> Twitter</p>
+        <p class="footer2-p"><i class="fa-brands fa-telegram"></i> Telegram</p>
+      </div>
+
+      <div class="footer-sub3">
+        <p class="footer3-h">Contact Us</p>
+        <p class="footer3-p">
+          Ph no. - 959123456798 / 09 - 789456123 logitech@gmail.com
+        </p>
+        <input type="email" class="footer3-search" />
+        <button class="footer3-btn">Send</button>
+      </div>
+    </div>
+    <hr />
+    <div class="footer-bottom">
+      <p class="footer-bottom-p">Copyright &copy; 2026 - Designed By L3 B47</p>
+    </div>
+  </body>
+</html>
